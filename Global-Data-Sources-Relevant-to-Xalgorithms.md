@@ -20,3 +20,7 @@ Consumer Prices: http://www.worldeconomics.com/GlobalPriceIndexes/WorldPriceInde
 
 Earth Indicators: http://landsat.usgs.gov/best_spectral_bands_to_use.php ([Landsat 8 Data Users Handbook](http://landsat.usgs.gov//l8handbook.php))
 
+## Product Codes
+
+[Harmonized System (HS) Codes](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_NOM_DTL&StrNom=HS_2002&StrLanguageCode=EN&IntPcKey=&StrLayoutCode=)
+
