@@ -18,3 +18,5 @@ Consumer Prices: http://www.numbeo.com/common/api.jsp
 
 Consumer Prices: http://www.worldeconomics.com/GlobalPriceIndexes/WorldPriceIndex.efp
 
+Earth Indicators: http://landsat.usgs.gov/best_spectral_bands_to_use.php ([Landsat 8 Data Users Handbook](http://landsat.usgs.gov//l8handbook.php))
+
