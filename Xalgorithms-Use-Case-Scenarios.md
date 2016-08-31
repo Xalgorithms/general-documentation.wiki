@@ -1,3 +1,3 @@
 Text coming soon.
 
-~ jpotin@xalgorithms.org
+~ jpotvin@xalgorithms.org
