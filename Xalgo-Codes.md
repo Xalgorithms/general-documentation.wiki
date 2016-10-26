@@ -1,13 +1,42 @@
 ## RATIONALE
 
-When Xalgorithms components are exchanging data with underlying commerce, forms or payment systems, such systems may or may not provide a means of separately coding the fields that transaction parties want. For example: UNSPSC, HS, ISIC and SKU codes. 
+When Xalgorithms components are exchanging data with a diversity of underlying commerce, forms or payment systems, such systems may or may not provide a means of separately coding the fields that transaction parties want. For example: UNSPSC, HS, ISIC and SKU codes. Also we cannot assume that they implement UBL at all, or correctly.
+
+Xalgo Codes provide a way for sellers, buyer and intermediaries to exchange UBL data and global coding standards data through non-conformant systems and interfaces.
 
 The Xalgo Code is a flexible and extensible protocol for use in an "Item Code" field (or similar) to express a concatenated string of codes all in one as follows: ISIC[J6201]UNSPSC[43233500]HS[991999]SKU[...] Such an approach is extensible to any other potential codes the parties may want to include:
-UPC (Universal Product Codes)
-EAN (International Article Numbers)
-GTIN (Global Trade Identification Numbers)
+* UPC (Universal Product Codes)
+* EAN (International Article Numbers)
+* GTIN (Global Trade Identification Numbers)
+Currently this uses a verbose way to identify each segment code type, but this is for ease of use during alpha. The data can be reduced later, say for beta.
 
-For current prototyping during Xalgorithms Alpha v0.x.x, we use ISIC, UNSPSC, HS and SKU. Following is reference information on each of these:
+## PARSING THE CONCATENATED CODES INTO UBL-CONFORMANT DATA (draft for discussion)
+
+When Lichen obtains a properly-formed concatenated string from a generic "Item Code" field in an underlying commerce, forms or payment solution, it parses the segments into their correct UBL elements.
+
+### ISIC
+
+ISIC is a organization classification expressing what industry an organization is classified as. Lichen (alpha) uses this for the seller/supplier, and it's meant as a attribute linked to an instance of a commodity/item within the context of the present transaction, within a longer supply chain of transactions.
+
+In UBL this is located in "Party":
+http://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-AllDocuments-2.1.html#t-CommonLibrary-1312
+... called IndustryClassificationCode:
+http://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-AllDocuments-2.1.html#t-CommonLibrary-1318
+
+### UNSPSC
+
+UNSPSC codes be stored with <cac:Item> using <cac:CommodityClassification> 
+http://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-AllDocuments-2.1.html#Table_Item.CommodityClassification
+
+<http://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-AllDocuments-2.1.html#t-CommonLibrary-270>http://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-AllDocuments-2.1.html#t-CommonLibrary-270
+
+### HS Code
+
+HS codes can be stored with <cac:Item> using <cbc:ItemClassificationCode>
+
+## XALGO CODES (Preliminary Suggestion)
+
+For current prototyping during Xalgorithms Alpha v0.x.x, we use ISIC, UNSPSC, HS and SKU. Following is reference information on each of these.
 
 ## INDUSTRY CODE OF SELLER/SUPPLIER
 
