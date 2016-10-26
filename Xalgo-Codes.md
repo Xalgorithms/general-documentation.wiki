@@ -10,7 +10,7 @@ The Xalgo Code is a flexible and extensible protocol for use in an "Item Code" f
 * GTIN (Global Trade Identification Numbers)
 Currently this uses a verbose way to identify each segment code type, but this is for ease of use during alpha. The data can be reduced later, say for beta.
 
-## PARSING THE CONCATENATED CODES INTO UBL-CONFORMANT DATA (draft for discussion)
+## PARSING THE CONCATENATED CODES INTO UBL-CONFORMANT DATA (preliminary draft for discussion)
 
 When Lichen obtains a properly-formed concatenated string from a generic "Item Code" field in an underlying commerce, forms or payment solution, it parses the segments into their correct UBL elements.
 
@@ -34,7 +34,7 @@ http://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-AllDocuments-2
 
 HS codes can be stored with <cac:Item> using <cbc:ItemClassificationCode>
 
-## XALGO CODES (Preliminary Suggestion)
+## GLOBAL STANDARD CODES FOR XALGORITHMS ALPHA (preliminary draft for discussion)
 
 For current prototyping during Xalgorithms Alpha v0.x.x, we use ISIC, UNSPSC, HS and SKU. Following is reference information on each of these.
 
