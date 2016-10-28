@@ -1,6 +1,6 @@
 ## RATIONALE
 
-When Xalgorithms components are exchanging data with a diversity of underlying commerce, forms or payment systems, such systems may or may not provide a means of separately coding the fields that transaction parties want. For example: UNSPSC, HS, ISIC and SKU codes. Also we cannot assume that they implement UBL at all, or correctly.
+When Xalgorithms components exchanging data with underlying commerce, forms or payment systems, such systems may or may not provide an obvious direct means of applying global standards-based codes to transactions (such as UNSPSC, HS, ISIC and SKU codes). Also we cannot assume that such systems mplement UBL at all, or broadly enough.
 
 Xalgo Codes provide a way for sellers, buyer and intermediaries to exchange UBL data and global coding standards data through non-conformant systems and interfaces.
 
@@ -32,7 +32,8 @@ http://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-AllDocuments-2
 
 ### HS Code
 
-HS codes can be stored with <cac:Item> using <cbc:ItemClassificationCode>
+HS codes can also be stored with cac:Item using cbc:ItemClassificationCode
+   through cac:CommodityClassification as is done with UNSPSC (see below)
 
 ## GLOBAL STANDARD CODES FOR XALGORITHMS ALPHA (preliminary draft for discussion)
 
@@ -65,6 +66,11 @@ UNSPSC has a 4-level tree structure (Segment, Family, Class and Commodity) expre
     Commodity 441031 03 Toner
 
 Find UNSPSC: http://www.unspsc.org/search-code
+
+UNSPSC codes be stored with cac:Item using cac:CommodityClassification 
+http://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-AllDocuments-2.1.html#Table_Item.CommodityClassification 
+This can specify the value in the cbc:ItemClassificationCode 
+http://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-AllDocuments-2.1.html#t-CommonLibrary-270 element.
 
 UNSPSC Download: https://www.unspsc.org/codeset-downloads
 
