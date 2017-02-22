@@ -1,5 +1,7 @@
 The **xa-arch wiki** is used to maintain evolving documentation.
 
+[[An Internet of Rules and the Purpose of Xalgo Form]]
+
 [[Xalgo Form Adopts the RASE Method]]
 
 [[Global Data Sources Relevant to Xalgorithms]]
