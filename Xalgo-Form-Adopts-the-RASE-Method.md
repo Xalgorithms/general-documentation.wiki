@@ -13,6 +13,7 @@ RASE methodology serves the dual purpose of providing a simple requirements reco
 Xalgorithms' Lichen and the generic Internet of Rules context avoids the need to transcribe each rule from tabular form to script (such as Kasim et.al. 2013, p.18), but Xalgo Form presents no obstables to conversion to scripts suited to specific computing solutions. 
 
 Tala Kasim et.al. illustrate a sample set of logical relationships amongst rows of a RASE table for the expression of a rule, in the illustration below.
+![A diagram of RASE data relationships](https://xalgorithms.org/wp-content/uploads/RASE_logical-expansion_fig6.png)
 
 Not all semantically useful information in the natural language expression of a law or regulation can be categorized under the four RASE operators. Therefore Hjelseth provides the Tx3 methodology for classifying rules to express the degree of computability of the law or regulation (Transcribe, Transform, Transfer). 
 * Transcribe refers the translation of a natural language statement directly into a RASE table.
