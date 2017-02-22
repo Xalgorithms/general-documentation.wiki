@@ -4,6 +4,8 @@ The **xa-arch wiki** is used to maintain evolving documentation.
 
 [[Xalgo Form Adopts the RASE Method]]
 
+[Table Transformation in the Limited-Purpose Xalgo Form](http://www.xalgorithms.org)
+
 [[Global Data Sources Relevant to Xalgorithms]]
 
 [[Using Standard Codified Data]]
