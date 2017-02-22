@@ -1,6 +1,6 @@
 The **xa-arch wiki** is used to maintain evolving documentation.
 
-[[Xalgo Form Adopts the RASE Method (Requirement, Applies, Selection, Exceptions)]]
+[[Xalgo Form Adopts the RASE Method]]
 
 [[Global Data Sources Relevant to Xalgorithms]]
 
