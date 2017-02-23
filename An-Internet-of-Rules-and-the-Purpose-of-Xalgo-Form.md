@@ -7,6 +7,7 @@
 ### Generic Rule Publishing Requirements
 
 * https://xalgorithms.org/generic-rule-publishing-requirements/
+* [A method is under development](https://xalgorithms.org/extending-ubl/) for the version control of rules in Xalgo Form.
 
 ### Understanding the Purpose of Xalgo Form
 
