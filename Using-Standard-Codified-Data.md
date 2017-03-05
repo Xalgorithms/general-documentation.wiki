@@ -30,7 +30,10 @@ http://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-AllDocuments-2
 
 <http://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-AllDocuments-2.1.html#t-CommonLibrary-270>http://docs.oasis-open.org/ubl/os-UBL-2.1/mod/summary/reports/UBL-AllDocuments-2.1.html#t-CommonLibrary-270
 
-### HS Code
+### HS Code 
+
+Integrated Trade Intelligence Portal
+https://www.wto.org/english/res_e/statis_e/itip_e.htm
 
 HS codes can also be stored with cac:Item using cbc:ItemClassificationCode
    through cac:CommodityClassification as is done with UNSPSC (see below)
