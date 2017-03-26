@@ -1,6 +1,16 @@
-Xalgo Form may adopt, in whole or in part, the RASE (Requirement, Applies, Selection and Exceptions) semantic­ mark­up methodology developed by Eilif Hjelseth ([Hjelseth 2015](https://xalgorithms.org/wp-content/uploads/Eilif_Hjelseth_RASE-T3-TIO_pp55-58_2015-11-06.pdf)) and others. RASE is a data structure optimized for documenting all the functional elements contained in natural language texts of laws and regulations, applying a meta-data mark-up based on four operators: Requirement (R), Applicabilities (A), Selection (S) and Exceptions (E). A RASE table expresses the results with attributes and values that should provide the complete expression of each rule in an efficient machine-readable form. 
+The Xalgo "Form of Expression" (or perhaps better referred to as a "high-level language", an "instruction set", or a "protocol') involves two kinds of primary tables:
+* Data Reference Tables (e.g. the [UBL](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=ubl) schema; [ISO 1366](https://www.iso.org/iso-3166-country-codes.html); [UNSPSC](https://www.unspsc.org/codeset-downloads); [UN ISIC](https://unstats.un.org/unsd/cr/registry/isic-4.asp) codes);
+* Algorithm Reference Tables (e.g. to express a rule, such as a tax, a tariff, a subscription, etc.).
 
-RASE methodology serves the dual purpose of providing a simple requirements record for each rule, while at the same time expressing the rule in a directly executable form. A template RASE table contains the following columns: 
+In practice there are also Joined Tables (tables joined for a particular case) that are stored for re-use, and Temporary Tables that are auto-generated and transient during processing.
+
+The Algorithm Reference Tables in Xalgo adopt the RASE (Requirement, Applies, Selection and Exceptions) semantic­ mark­up methodology developed by Eilif Hjelseth ([Hjelseth 2015](https://xalgorithms.org/wp-content/uploads/Eilif_Hjelseth_RASE-T3-TIO_pp55-58_2015-11-06.pdf)) and others. RASE is a data structure optimized for documenting all the functional elements contained in natural language texts of laws and regulations, applying a meta-data mark-up based on four operators: Requirement (R), Applicabilities (A), Selection (S) and Exceptions (E). A RASE table expresses the results with attributes and values that should provide the complete expression of each rule in an efficient machine-readable form. For example:
+* R: A transaction tax rule would specify that Price is multiplied by 0.5.
+* A: This tax rule applies uniformly for all UNSPSC product and service categories.
+* S: This tax rule applies differently to the following UNSPSC codes.
+* E: This tax rules does not appluy to the following UNSPSC codes
+
+The RASE methodology serves the dual purpose of providing a simple requirements record for each rule, while at the same time expressing the rule in a directly executable form. A template RASE table contains the following columns: 
 * Mark-up metric phrase
 * Operator (R, A, S or E)
 * Object type
