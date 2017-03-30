@@ -5,18 +5,8 @@ The Xalgo "Form of Expression" (or perhaps better referred to as a "high-level l
 In practice there are also Joined Tables (tables joined for a particular case) that are stored for re-use, and Temporary Tables that are auto-generated and transient during processing.
 
 Xalgo Logic Tables have the following general layout (using tab delimiters), where "state" is synonymous with "condition":
-
-STATE								║ACTION					
-a	b	c	d	e	f	g	h	║i	j	k	l	m
-═	═	═	═	═	═	═	═	═	═	═	═	═
-1	0	-	-	-	-	-	-	║1	 	1	 	 
-1	1	-	-	-	-	-	-	║	1 	 	 	 
-1	0	-	-	-	-	-	-	║1	 	 	 	 
-0	1	-	-	0	-	-	0	║ 	1	1	1	 
--	1	1	1	-	-	-	-	║1	1	 	 	 
-1	-	1	-	0	1	1	-	║ 	 	1	1	1
-1	0	0	-	-	0	-	1	║1	 	1	1	 
-
+![logic table layout](https://xalgorithms.org/wp-content/uploads/logic-table-layout.png)
+ 
 Note that each individual rule is expressed as a single row using three symbols:
 * 1≡ confirmed as "present"
 * 0≡ confirmed as "not present"
