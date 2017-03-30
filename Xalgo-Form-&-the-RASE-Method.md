@@ -4,7 +4,39 @@ The Xalgo "Form of Expression" (or perhaps better referred to as a "high-level l
 
 In practice there are also Joined Tables (tables joined for a particular case) that are stored for re-use, and Temporary Tables that are auto-generated and transient during processing.
 
-The Algorithm Reference Tables in Xalgo adopt the RASE (Requirement, Applies, Selection and Exceptions) semantic­ mark­up methodology developed by Eilif Hjelseth ([Hjelseth 2015](https://xalgorithms.org/wp-content/uploads/Eilif_Hjelseth_RASE-T3-TIO_pp55-58_2015-11-06.pdf)) and others. RASE is a data structure optimized for documenting all the functional elements contained in natural language texts of laws and regulations, applying a meta-data mark-up based on four operators: Requirement (R), Applicabilities (A), Selection (S) and Exceptions (E). A RASE table expresses the results with attributes and values that should provide the complete expression of each rule in an efficient machine-readable form. For example:
+Xalgo Logic Tables have the following general layout (using tab delimiters), where "state" is synonymous with "condition":
+
+STATE								║ACTION					
+a	b	c	d	e	f	g	h	║i	j	k	l	m
+═	═	═	═	═	═	═	═	═	═	═	═	═
+1	0	-	-	-	-	-	-	║1	 	1	 	 
+1	1	-	-	-	-	-	-	║	1 	 	 	 
+1	0	-	-	-	-	-	-	║1	 	 	 	 
+0	1	-	-	0	-	-	0	║ 	1	1	1	 
+-	1	1	1	-	-	-	-	║1	1	 	 	 
+1	-	1	-	0	1	1	-	║ 	 	1	1	1
+1	0	0	-	-	0	-	1	║1	 	1	1	 
+
+Note that each individual rule is expressed as a single row using three symbols:
+* 1≡ confirmed as "present"
+* 0≡ confirmed as "not present"
+* -≡ confirmed as "don't care"
+
+2. Actions are inferred from conditions. 
+
+3. While data may contain nulls, if a state rule cell containing a 1 or 0 is met with a null, this returns an error.
+
+4. The condition columns are the table key.
+
+5. A rule efficiency objective in all cases is to minimize the number of conditions which must be considered in order to infer a particular action. In practice, IF two rules agree in all conditions but one AND differing entries are "1" and "0"; AND actions for the two rules are identical; THEN both rules may be consolidated into a single rule by replacing the differing entries by a "don't-care" symbol (-).
+
+6. For example:
+* a≡ UNSPSC|50405500|peanuts
+* b≡ HS|2008112000 1|roasted & salted peanuts
+* i≡ price*vat1
+* j≡ price*vat2
+ 
+We are currently thinking through the best way to adopt into this structure the RASE (Requirement, Applies, Selection and Exceptions) semantic­ mark­up methodology developed by Eilif Hjelseth ([Hjelseth 2015](https://xalgorithms.org/wp-content/uploads/Eilif_Hjelseth_RASE-T3-TIO_pp55-58_2015-11-06.pdf)) and others. RASE is a data structure optimized for documenting all the functional elements contained in natural language texts of laws and regulations, applying a meta-data mark-up based on four operators: Requirement (R), Applicabilities (A), Selection (S) and Exceptions (E). A RASE table expresses the results with attributes and values that should provide the complete expression of each rule in an efficient machine-readable form. For example:
 * R: A transaction tax rule would specify that Price is multiplied by 0.5.
 * A: This tax rule applies uniformly for all UNSPSC product and service categories.
 * S: This tax rule applies differently to the following UNSPSC codes.
