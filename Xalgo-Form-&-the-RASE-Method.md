@@ -12,15 +12,11 @@ Note that each individual rule is expressed as a single row using three symbols:
 * 0≡ confirmed as "not present"
 * -≡ confirmed as "don't care"
 
-2. Actions are inferred from conditions. 
+Actions are inferred from conditions, and the condition columns are the table key. And while data may contain nulls, if a state rule cell containing a 1 or 0 is met with a null, this returns an error. 
 
-3. While data may contain nulls, if a state rule cell containing a 1 or 0 is met with a null, this returns an error.
+A rule efficiency objective in all cases is to minimize the number of conditions which must be considered in order to infer a particular action. In practice, IF two rules agree in all conditions but one AND differing entries are "1" and "0"; AND actions for the two rules are identical; THEN both rules may be consolidated into a single rule by replacing the differing entries by a "don't-care" symbol (-).
 
-4. The condition columns are the table key.
-
-5. A rule efficiency objective in all cases is to minimize the number of conditions which must be considered in order to infer a particular action. In practice, IF two rules agree in all conditions but one AND differing entries are "1" and "0"; AND actions for the two rules are identical; THEN both rules may be consolidated into a single rule by replacing the differing entries by a "don't-care" symbol (-).
-
-6. For example:
+For example:
 * a≡ UNSPSC|50405500|peanuts
 * b≡ HS|2008112000 1|roasted & salted peanuts
 * i≡ price*vat1
