@@ -1,4 +1,4 @@
-The Xalgo "Form of Expression" (or perhaps better referred to as a "high-level language", an "instruction set", or a "protocol') involves two kinds of primary tables:
+Xalgo "Expression" (or perhaps better referred to as a "high-level language", an "instruction set", or a "protocol') involves two kinds of primary tables:
 * Data Reference Tables (e.g. the [UBL](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=ubl) schema; [ISO 1366](https://www.iso.org/iso-3166-country-codes.html); [UNSPSC](https://www.unspsc.org/codeset-downloads); [UN ISIC](https://unstats.un.org/unsd/cr/registry/isic-4.asp) codes);
 * Algorithm Reference Tables (e.g. to express a rule, such as a tax, a tariff, a subscription, etc.).
 
